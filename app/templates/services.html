@@ -1,0 +1,404 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Services | Supreme Deep Clean{% endblock %}
+{% block content %}
+
+<!-- ===== HERO SECTION ===== -->
+<section class="relative h-[50vh] flex items-center justify-center bg-black text-white overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&q=80" 
+         alt="About Us" 
+         class="w-full h-full object-cover opacity-30 ">
+  </div>
+  
+  <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+    <h1 class="text-6xl md:text-8xl font-black uppercase leading-tight mb-6">
+      OUR SERVICES
+    </h1>
+    <div class="w-24 h-1 bg-white mx-auto"></div>
+  </div>
+</section>
+
+<!-- ===== SERVICES OVERVIEW ===== -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">What We Offer</span>
+      <h2 class="text-5xl font-black uppercase mb-6">
+        PREMIUM SERVICES
+      </h2>
+      <div class="w-20 h-1 bg-black mx-auto mb-6"></div>
+      <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+        Every service is executed with precision, using eco-friendly products and advanced cleaning technology.
+      </p>
+    </div>
+
+    <!-- Service 1: Deep House Cleaning -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+      <div class="relative order-2 lg:order-1">
+        <div class="absolute -inset-4 bg-black transform -rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80" 
+             alt="Deep House Cleaning" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -left-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="home" class="w-12 h-12"></i>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2">
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Residential</span>
+        <h3 class="text-4xl font-black uppercase mb-6">DEEP HOUSE CLEANING</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Our signature deep house cleaning service transforms your home into a pristine sanctuary. We tackle every surface, corner, and crevice with meticulous attention to detail.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Complete kitchen sanitization</strong> - appliances, counters, cabinets</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Bathroom deep clean</strong> - tiles, grout, fixtures, mirrors</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Living areas</strong> - dusting, vacuuming, surface cleaning</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Bedroom refresh</strong> - wardrobes, surfaces, floor care</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+    </div>
+
+    <!-- Service 2: Commercial Cleaning -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+      <div>
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Business</span>
+        <h3 class="text-4xl font-black uppercase mb-6">COMMERCIAL CLEANING</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Professional office and workspace cleaning that creates a healthy, productive environment for your team and impresses your clients.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Office spaces</strong> - desks, workstations, meeting rooms</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Reception areas</strong> - first impressions that last</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Restroom sanitization</strong> - hospital-grade cleaning</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Flexible scheduling</strong> - after hours or weekends</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-black transform rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" 
+             alt="Commercial Cleaning" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -right-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="briefcase" class="w-12 h-12"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 3: Carpet & Upholstery -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+      <div class="relative order-2 lg:order-1">
+        <div class="absolute -inset-4 bg-black transform -rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=800&q=80" 
+             alt="Carpet Cleaning" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -left-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="armchair" class="w-12 h-12"></i>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2">
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Specialized</span>
+        <h3 class="text-4xl font-black uppercase mb-6">CARPET & UPHOLSTERY</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Professional fabric care that removes deep stains, allergens, and odors while extending the life of your carpets and furniture.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Steam cleaning</strong> - deep extraction for carpets</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Upholstery care</strong> - sofas, chairs, cushions</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Stain removal</strong> - advanced spot treatment</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Deodorizing</strong> - fresh, clean scent</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+    </div>
+
+    <!-- Service 4: End of Lease -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+      <div>
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Moving</span>
+        <h3 class="text-4xl font-black uppercase mb-6">END OF LEASE CLEANING</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Get your full bond back with our comprehensive end-of-lease cleaning service. We meet all real estate requirements and guarantee results.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Bond-back guarantee</strong> - 100% satisfaction or re-clean</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Full property clean</strong> - every room, every surface</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Window cleaning</strong> - inside and out</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Oven & appliances</strong> - deep degreasing</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-black transform rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?auto=format&fit=crop&w=800&q=80" 
+             alt="End of Lease" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -right-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="key" class="w-12 h-12"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service 5: Window Cleaning -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-24" data-aos="fade-up">
+      <div class="relative order-2 lg:order-1">
+        <div class="absolute -inset-4 bg-black transform -rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" 
+             alt="Window Cleaning" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -left-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="sparkles" class="w-12 h-12"></i>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2">
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Specialized</span>
+        <h3 class="text-4xl font-black uppercase mb-6">WINDOW CLEANING</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Crystal-clear windows that let natural light flood your space. Professional streak-free results for residential and commercial properties.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Interior & exterior</strong> - comprehensive window care</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Screen cleaning</strong> - remove dust and debris</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Frame & sill cleaning</strong> - complete treatment</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>High-rise capable</strong> - safety certified equipment</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+    </div>
+
+    <!-- Service 6: Sanitization -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+      <div>
+        <span class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-widest uppercase mb-4">Health & Safety</span>
+        <h3 class="text-4xl font-black uppercase mb-6">SANITIZATION SERVICES</h3>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+          Advanced disinfection and sanitization using hospital-grade products. Perfect for homes, offices, medical facilities, and high-traffic areas.
+        </p>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Hospital-grade products</strong> - effective against viruses & bacteria</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>High-touch surfaces</strong> - doorknobs, switches, handles</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Electrostatic spraying</strong> - comprehensive coverage</span>
+          </li>
+          <li class="flex items-start">
+            <i data-lucide="check" class="w-6 h-6 mr-3 flex-shrink-0"></i>
+            <span class="text-gray-700"><strong>Safe for all spaces</strong> - non-toxic, eco-friendly</span>
+          </li>
+        </ul>
+        <a href="{% url 'contact' %}" class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all">
+          BOOK THIS SERVICE →
+        </a>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-black transform rotate-2"></div>
+        <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=800&q=80" 
+             alt="Sanitization" 
+             class="relative z-10 w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-500">
+        <div class="absolute -bottom-6 -right-6 bg-white border-4 border-black p-6 z-20">
+          <i data-lucide="shield-check" class="w-12 h-12"></i>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== ADDITIONAL SERVICES ===== -->
+<section class="bg-black text-white py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">More Services</span>
+      <h2 class="text-5xl font-black uppercase mb-4">
+        ADDITIONAL SOLUTIONS
+      </h2>
+      <div class="w-20 h-1 bg-white mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up">
+        <i data-lucide="trash-2" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Post-Construction</h4>
+        <p class="text-gray-700 mb-4">Complete cleanup after renovations or new builds. Remove dust, debris, and residue.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up" data-aos-delay="100">
+        <i data-lucide="spray-can" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Pressure Washing</h4>
+        <p class="text-gray-700 mb-4">Exterior cleaning for driveways, patios, decks, and building facades.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up" data-aos-delay="200">
+        <i data-lucide="wind" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Air Duct Cleaning</h4>
+        <p class="text-gray-700 mb-4">Improve air quality by removing dust, allergens, and contaminants from HVAC systems.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up" data-aos-delay="300">
+        <i data-lucide="refrigerator" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Appliance Deep Clean</h4>
+        <p class="text-gray-700 mb-4">Specialized cleaning for ovens, refrigerators, dishwashers, and more.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up" data-aos-delay="400">
+        <i data-lucide="sparkle" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Tile & Grout Cleaning</h4>
+        <p class="text-gray-700 mb-4">Restore the original beauty of your tiles with professional deep cleaning and sealing.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+      <div class="bg-white text-black p-8 border-l-4 border-white" data-aos="fade-up" data-aos-delay="500">
+        <i data-lucide="calendar" class="w-12 h-12 mb-4"></i>
+        <h4 class="text-2xl font-black uppercase mb-4">Regular Maintenance</h4>
+        <p class="text-gray-700 mb-4">Scheduled weekly, bi-weekly, or monthly cleaning to keep your space pristine year-round.</p>
+        <a href="{% url 'contact' %}" class="font-bold text-sm uppercase inline-flex items-center hover:translate-x-2 transition-transform">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE OUR SERVICES ===== -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-black uppercase mb-4">
+        THE SUPREME<br/>DIFFERENCE
+      </h2>
+      <div class="w-20 h-1 bg-black mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <div class="text-center" data-aos="fade-up">
+        <div class="w-20 h-20 bg-black text-white flex items-center justify-center mx-auto mb-6">
+          <i data-lucide="leaf" class="w-10 h-10"></i>
+        </div>
+        <h4 class="text-xl font-black uppercase mb-3">Eco-Friendly</h4>
+        <p class="text-gray-700">Non-toxic, biodegradable products safe for your family and pets.</p>
+      </div>
+
+      <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-20 h-20 bg-black text-white flex items-center justify-center mx-auto mb-6">
+          <i data-lucide="users" class="w-10 h-10"></i>
+        </div>
+        <h4 class="text-xl font-black uppercase mb-3">Trained Experts</h4>
+        <p class="text-gray-700">Certified professionals with years of experience and expertise.</p>
+      </div>
+
+      <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-20 h-20 bg-black text-white flex items-center justify-center mx-auto mb-6">
+          <i data-lucide="shield" class="w-10 h-10"></i>
+        </div>
+        <h4 class="text-xl font-black uppercase mb-3">Fully Insured</h4>
+        <p class="text-gray-700">Complete coverage for your peace of mind and protection.</p>
+      </div>
+
+      <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+        <div class="w-20 h-20 bg-black text-white flex items-center justify-center mx-auto mb-6">
+          <i data-lucide="badge-check" class="w-10 h-10"></i>
+        </div>
+        <h4 class="text-xl font-black uppercase mb-3">Guaranteed Results</h4>
+        <p class="text-gray-700">100% satisfaction or we'll re-clean at no extra cost.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,396 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Home | Supreme Deep Clean{% endblock %}
+{% block content %}
+
+<!-- ===== HERO SECTION ===== -->
+<section class="relative h-screen flex items-center justify-center text-center text-white overflow-hidden"
+  style="background-image: url('https://img.freepik.com/free-photo/professional-cleaning-service-person-using-steam-cleaner-office_23-2150520602.jpg?semt=ais_hybrid&w=740&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+
+  <!-- Content -->
+  <div class="relative z-10 px-4 max-w-5xl mx-auto">
+    <div class="mb-8">
+      <span
+        class="inline-block px-6 py-2 bg-white text-black text-sm font-bold tracking-widest uppercase rounded-full">Premium
+        Cleaning Services</span>
+    </div>
+    <h1 class="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight">
+      SUPREME<br />
+      <span class="text-white/80">DEEP CLEAN</span>
+    </h1>
+    <p class="text-lg md:text-xl mb-12 text-gray-200 max-w-2xl mx-auto leading-relaxed">
+      Experience pristine perfection. Melbourne's most trusted deep cleaning specialists since 2016.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href="{% url 'contact' %}"
+        class="bg-white text-black px-8 py-4 font-bold text-lg rounded-none hover:bg-gray-200 transition-all transform hover:scale-105">BOOK
+        NOW</a>
+      <a href="{% url 'gallery' %}"
+        class="border-2 border-white text-white px-8 py-4 font-bold text-lg rounded-none hover:bg-white hover:text-black transition-all transform hover:scale-105">OUR
+        WORK</a>
+    </div>
+  </div>
+
+
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <i data-lucide="chevron-down" class="w-8 h-8 text-white"></i>
+  </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Image Side -->
+      <div data-aos="fade-right" class="relative">
+        <div class="absolute -inset-4 bg-black transform rotate-3"></div>
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+          alt="Professional Cleaning"
+          class="relative z-10 w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-500" />
+        <div class="absolute -bottom-8 -right-8 bg-black text-white p-8 z-20 max-w-xs">
+          <p class="text-6xl font-black mb-2">9+</p>
+          <p class="text-sm font-bold tracking-wider">YEARS OF EXCELLENCE</p>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div data-aos="fade-left">
+        <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">WHO WE ARE</span>
+        <h2 class="text-5xl font-black mb-6 text-black leading-tight">
+          CLEANING<br />ELEVATED TO<br />AN ART FORM
+        </h2>
+        <div class="w-20 h-1 bg-black mb-6"></div>
+        <p class="text-gray-700 text-lg leading-relaxed mb-6 text-justify">
+          Supreme Deep Clean sets the benchmark for professional cleaning services across Victoria. Since 2016, we've
+          been delivering immaculate results through meticulous attention to detail and uncompromising standards.
+        </p>
+        <p class="text-gray-700 text-lg leading-relaxed mb-8 text-justify">
+          Our team of certified cleaning specialists use cutting-edge techniques and eco-friendly products to transform
+          spaces into spotless sanctuaries.
+        </p>
+        <a href="{% url 'about' %}"
+          class="inline-block bg-black text-white font-bold px-8 py-4 rounded-none hover:bg-gray-800 transition-all transform hover:translate-x-2">DISCOVER
+          MORE →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES SECTION ===== -->
+<section class="bg-black py-24 px-6 text-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">WHAT WE DO</span>
+      <h2 class="text-5xl font-black uppercase mb-4">
+        OUR <span class="text-white/60">SERVICES</span>
+      </h2>
+      <div class="w-20 h-1 bg-white mx-auto"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Deep House Cleaning -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="home" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">Deep House Cleaning</h3>
+          <p class="text-gray-600">Comprehensive cleaning for every corner of your home.</p>
+        </div>
+      </div>
+
+      <!-- Commercial Cleaning -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up" data-aos-delay="100">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="briefcase" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">Commercial Cleaning</h3>
+          <p class="text-gray-600">Professional office and workspace sanitization.</p>
+        </div>
+      </div>
+
+      <!-- Carpet & Upholstery -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up" data-aos-delay="200">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="armchair" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">Carpet & Upholstery</h3>
+          <p class="text-gray-600">Expert fabric care and stain removal.</p>
+        </div>
+      </div>
+
+      <!-- End of Lease -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up" data-aos-delay="300">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="key" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">End of Lease</h3>
+          <p class="text-gray-600">Bond-back guarantee cleaning services.</p>
+        </div>
+      </div>
+
+      <!-- Window Cleaning -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up" data-aos-delay="400">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="sparkles" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">Window Cleaning</h3>
+          <p class="text-gray-600">Crystal-clear windows, inside and out.</p>
+        </div>
+      </div>
+
+      <!-- Sanitization Services -->
+      <div class="group relative overflow-hidden bg-white" data-aos="fade-up" data-aos-delay="500">
+        <div class="aspect-square overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=600&q=80"
+            class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500">
+        </div>
+        <div class="p-6 bg-white text-black">
+          <i data-lucide="shield-check" class="w-8 h-8 mb-3"></i>
+          <h3 class="text-2xl font-black mb-2 uppercase">Sanitization Services</h3>
+          <p class="text-gray-600">Advanced disinfection and hygiene solutions.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US SECTION ===== -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">THE DIFFERENCE</span>
+      <h2 class="text-5xl font-black uppercase text-black mb-4">
+        WHY CHOOSE<br />SUPREME DEEP CLEAN
+      </h2>
+      <div class="w-20 h-1 bg-black mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="group" data-aos="fade-up">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="award" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">Certified Excellence</h4>
+          <p class="text-gray-300">Industry-leading standards and trained professionals.</p>
+        </div>
+      </div>
+
+      <div class="group" data-aos="fade-up" data-aos-delay="100">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="leaf" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">Eco-Friendly</h4>
+          <p class="text-gray-300">Safe, non-toxic products for your family and pets.</p>
+        </div>
+      </div>
+
+      <div class="group" data-aos="fade-up" data-aos-delay="200">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="clock" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">Time Guaranteed</h4>
+          <p class="text-gray-300">Punctual service that respects your schedule.</p>
+        </div>
+      </div>
+
+      <div class="group" data-aos="fade-up" data-aos-delay="300">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="shield" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">Fully Insured</h4>
+          <p class="text-gray-300">Complete protection and peace of mind.</p>
+        </div>
+      </div>
+
+      <div class="group" data-aos="fade-up" data-aos-delay="400">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="star" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">5-Star Rated</h4>
+          <p class="text-gray-300">Consistently exceptional reviews from clients.</p>
+        </div>
+      </div>
+
+      <div class="group" data-aos="fade-up" data-aos-delay="500">
+        <div class="bg-black text-white p-8 h-full transform group-hover:-translate-y-2 transition-all duration-300">
+          <i data-lucide="badge-check" class="w-12 h-12 mb-4"></i>
+          <h4 class="text-2xl font-black mb-3 uppercase">100% Satisfaction</h4>
+          <p class="text-gray-300">We don't stop until you're completely happy.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS SECTION ===== -->
+<section class="bg-black py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4 block">CLIENT TESTIMONIALS</span>
+      <h2 class="text-5xl font-black uppercase text-white mb-4">
+        WHAT PEOPLE SAY
+      </h2>
+      <div class="w-20 h-1 bg-white mx-auto"></div>
+    </div>
+
+    <!-- Testimonial Carousel -->
+    <div class="relative overflow-hidden">
+      <div id="testimonialCarousel" class="flex gap-6 animate-scroll">
+
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"Absolutely spotless! The team was professional, efficient, and left
+            my home gleaming. Best cleaning service in Melbourne."</p>
+          <h4 class="font-black text-xl uppercase">Sarah Mitchell</h4>
+          <p class="text-sm text-gray-600">Homeowner, Toorak</p>
+        </div>
+
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"Supreme Deep Clean transformed our office space. Impeccable attention
+            to detail and outstanding customer service."</p>
+          <h4 class="font-black text-xl uppercase">James Chen</h4>
+          <p class="text-sm text-gray-600">Office Manager, CBD</p>
+        </div>
+
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"Got my full bond back thanks to their thorough end-of-lease clean.
+            Highly recommend to anyone moving out!"</p>
+          <h4 class="font-black text-xl uppercase">Emma Rodriguez</h4>
+          <p class="text-sm text-gray-600">Tenant, Richmond</p>
+        </div>
+
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"Reliable, trustworthy, and incredibly thorough. They've been cleaning
+            our property portfolio for years."</p>
+          <h4 class="font-black text-xl uppercase">Michael Patel</h4>
+          <p class="text-sm text-gray-600">Property Manager, South Yarra</p>
+        </div>
+
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"The deep clean exceeded all expectations. Every surface sparkles and
+            the eco-friendly products are a huge plus!"</p>
+          <h4 class="font-black text-xl uppercase">Lisa Thompson</h4>
+          <p class="text-sm text-gray-600">Homeowner, Brighton</p>
+        </div>
+
+        <!-- Duplicate for seamless loop -->
+        <div class="bg-white text-black p-8 w-96 flex-shrink-0 border-l-4 border-black">
+          <div class="flex items-center mb-4">
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-black"></i>
+          </div>
+          <p class="text-lg mb-6 leading-relaxed">"Absolutely spotless! The team was professional, efficient, and left
+            my home gleaming. Best cleaning service in Melbourne."</p>
+          <h4 class="font-black text-xl uppercase">Sarah Mitchell</h4>
+          <p class="text-sm text-gray-600">Homeowner, Toorak</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-5xl md:text-6xl font-black uppercase mb-6 leading-tight">
+      READY FOR A<br />SPOTLESS SPACE?
+    </h2>
+    <div class="w-20 h-1 bg-black mx-auto mb-8"></div>
+    <p class="text-xl text-gray-700 mb-12 max-w-2xl mx-auto">
+      Experience the Supreme Deep Clean difference. Book your service today and discover what true cleanliness feels
+      like.
+    </p>
+    <a href="{% url 'contact' %}"
+      class="inline-block bg-black text-white font-bold px-12 py-5 text-lg rounded-none hover:bg-gray-800 transition-all transform hover:scale-105">
+      GET YOUR FREE QUOTE →
+    </a>
+  </div>
+</section>
+
+<!-- Lucide Icons -->
+<script>
+  lucide.createIcons();
+</script>
+
+<!-- Scrolling Animation -->
+<style>
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    display: flex;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+  }
+
+  .animate-scroll:hover {
+    animation-play-state: paused;
+  }
+</style>
+
+{% endblock %}
